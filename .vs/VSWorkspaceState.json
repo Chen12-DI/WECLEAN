@@ -1,0 +1,9 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ApiGateway",
+    "\\PaymentService",
+    "\\PaymentService\\Controllers"
+  ],
+  "PreviewInSolutionExplorer": false
+}

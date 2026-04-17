@@ -1,0 +1,14 @@
+C:\xampp\htdocs\codelgniter\HelloDotnet10\bin\Debug\net10.0\HelloDotnet10.exe
+C:\xampp\htdocs\codelgniter\HelloDotnet10\bin\Debug\net10.0\HelloDotnet10.deps.json
+C:\xampp\htdocs\codelgniter\HelloDotnet10\bin\Debug\net10.0\HelloDotnet10.runtimeconfig.json
+C:\xampp\htdocs\codelgniter\HelloDotnet10\bin\Debug\net10.0\HelloDotnet10.dll
+C:\xampp\htdocs\codelgniter\HelloDotnet10\bin\Debug\net10.0\HelloDotnet10.pdb
+C:\xampp\htdocs\codelgniter\HelloDotnet10\obj\Debug\net10.0\HelloDotnet10.GeneratedMSBuildEditorConfig.editorconfig
+C:\xampp\htdocs\codelgniter\HelloDotnet10\obj\Debug\net10.0\HelloDotnet10.AssemblyInfoInputs.cache
+C:\xampp\htdocs\codelgniter\HelloDotnet10\obj\Debug\net10.0\HelloDotnet10.AssemblyInfo.cs
+C:\xampp\htdocs\codelgniter\HelloDotnet10\obj\Debug\net10.0\HelloDotnet10.csproj.CoreCompileInputs.cache
+C:\xampp\htdocs\codelgniter\HelloDotnet10\obj\Debug\net10.0\HelloDotnet10.dll
+C:\xampp\htdocs\codelgniter\HelloDotnet10\obj\Debug\net10.0\refint\HelloDotnet10.dll
+C:\xampp\htdocs\codelgniter\HelloDotnet10\obj\Debug\net10.0\HelloDotnet10.pdb
+C:\xampp\htdocs\codelgniter\HelloDotnet10\obj\Debug\net10.0\HelloDotnet10.genruntimeconfig.cache
+C:\xampp\htdocs\codelgniter\HelloDotnet10\obj\Debug\net10.0\ref\HelloDotnet10.dll
